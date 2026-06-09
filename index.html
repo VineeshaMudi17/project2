@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mudi Vineesha | Premium Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0a0a0a;
+    color:white;
+}
+
+header{
+    position:sticky;
+    top:0;
+    background:#111;
+    padding:18px 8%;
+    border-bottom:2px solid #d4af37;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#d4af37;
+    font-size:32px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#d4af37;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:80px;
+    padding:60px 10%;
+}
+
+.hero-content{
+    max-width:600px;
+}
+
+.hero h1{
+    font-size:65px;
+    color:#d4af37;
+}
+
+.hero h3{
+    margin:15px 0;
+    font-size:28px;
+}
+
+.hero p{
+    color:#ccc;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.hero img{
+    width:400px;
+    height:400px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #d4af37;
+    box-shadow:
+    0 0 20px rgba(212,175,55,.5),
+    0 0 40px rgba(212,175,55,.4),
+    0 0 60px rgba(212,175,55,.3);
+    transition:.4s;
+}
+
+.hero img:hover{
+    transform:scale(1.05);
+}
+
+.btns{
+    margin-top:25px;
+}
+
+.btn{
+    display:inline-block;
+    margin:8px;
+    padding:12px 25px;
+    background:#d4af37;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:white;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    color:#d4af37;
+    font-size:42px;
+    margin-bottom:40px;
+}
+
+.card{
+    background:#151515;
+    border:1px solid rgba(212,175,55,.3);
+    border-radius:20px;
+    padding:25px;
+}
+
+.edu-grid,
+.skills,
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.skill{
+    background:#151515;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    border:1px solid rgba(212,175,55,.3);
+}
+
+.skill img{
+    width:70px;
+    height:70px;
+}
+
+.project{
+    background:#151515;
+    border-radius:20px;
+    overflow:hidden;
+    border:1px solid rgba(212,175,55,.3);
+}
+
+.project img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:20px;
+}
+
+.project-content h3{
+    color:#d4af37;
+    margin-bottom:10px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    border-top:2px solid #d4af37;
+}
+
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero img{
+    width:280px;
+    height:280px;
+}
+
+nav ul{
+    display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">Vineesha</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Mudi Vineesha</h1>
+
+<h3>B.Tech CSE | 4th Year | PBR VITS</h3>
+
+<p>
+Passionate Full Stack Developer specializing in
+Web Development, Java, Python and modern technologies.
+Creating elegant and user-friendly applications.
+</p>
+
+<div class="btns">
+<a class="btn" href="#projects">View Projects</a>
+<a class="btn" href="#contact">Contact Me</a>
+<a class="btn" href="#">GitHub</a>
+<a class="btn" href="resume.pdf">Resume</a>
+</div>
+
+</div>
+
+<div>
+<img src="c:\Users\sirig\OneDrive\图片 - Copy\Saved Pictures\vinee1.jpeg" alt="Mudi Vineesha">
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="card">
+<p>
+I am Mudi Vineesha, a Computer Science Engineering student from PBR VITS.
+I enjoy building websites, software applications and innovative solutions
+using HTML, CSS, JavaScript, Java, Python and SQL.
+</p>
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="title">Education & Technologies</h2>
+
+<div class="edu-grid">
+
+<div class="card">
+<h3>PBR VITS</h3>
+<p>B.Tech - Computer Science Engineering</p>
+<p>4th Year</p>
+</div>
+
+<div class="card">
+<h3>Frontend</h3>
+<p>HTML, CSS, JavaScript, Responsive Design</p>
+</div>
+
+<div class="card">
+<h3>Backend</h3>
+<p>Python, Flask, Java, SQL</p>
+</div>
+
+<div class="card">
+<h3>Cloud & Tools</h3>
+<p>Git, GitHub, VS Code, MySQL</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+
+<div class="skill">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+<h3>HTML</h3>
+</div>
+
+<div class="skill">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+<h3>CSS</h3>
+</div>
+
+<div class="skill">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+<h3>JavaScript</h3>
+</div>
+
+<div class="skill">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
+<h3>Java</h3>
+</div>
+
+<div class="skill">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+<h3>Python</h3>
+</div>
+
+<div class="skill">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
+<h3>SQL</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800">
+<div class="project-content">
+<h3>Lakshmi Kitchen</h3>
+<p>Online food ordering and management system.</p>
+</div>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800">
+<div class="project-content">
+<h3>Voice Text Converter</h3>
+<p>Voice-to-text and text-to-speech application.</p>
+</div>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1587145820266-a5951ee6f620?w=800">
+<div class="project-content">
+<h3>Modern Calculator</h3>
+<p>Responsive calculator using HTML, CSS and JavaScript.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="achievements">
+
+<h2 class="title">Achievements</h2>
+
+<div class="card">
+<ul>
+<li>Built multiple responsive websites.</li>
+<li>Developed Lakshmi Kitchen project.</li>
+<li>Created Voice Text Converter application.</li>
+<li>Worked on Java, Python and SQL projects.</li>
+</ul>
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact</h2>
+
+<div class="card">
+<p>📧 mudivineesha@gmail.com</p>
+<p>📱 +91 9876543210</p>
+<p>🏫 PBR VITS</p>
+<p>💻 GitHub: MUDI VINEESHA</p>
+<p>🔗 LinkedIn: MUDI VINEESHA</p>
+<p>📍 Andhra Pradesh, India</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 Mudi Vineesha | Premium Portfolio
+</footer>
+
+</body>
+</html>
